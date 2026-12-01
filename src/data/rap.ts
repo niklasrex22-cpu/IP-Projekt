@@ -67,7 +67,18 @@ export const RAP: Record<string, CantonRap> = {
     ],
   },
   ur: { tracks: [], missing: "Keine bekannte Rap-Grösse gefunden." },
-  sz: { tracks: [{ artist: "C.mEE", note: "Herkunft: Kanton Schwyz.", videoUrl: "https://www.youtube.com/watch?v=4o09V_aXWyE", videoTitle: "Obsessions" }] },
+  sz: {
+    tracks: [
+      {
+        artist: "C.mEE",
+        song: "Ich gseh nur vo wiitem geil us",
+        note: "Herkunft: Kanton Schwyz. Hook: Refrain ab 1:05 (1:05–1:26).",
+        hookUrl: "assets/audio/music/sz-hook-vo-wiitem.mp3",
+        videoUrl: "https://www.youtube.com/watch?v=4o09V_aXWyE",
+        videoTitle: "Obsessions",
+      },
+    ],
+  },
   ow: { tracks: [], missing: "Keine bekannte Rap-Grösse gefunden." },
   nw: { tracks: [], missing: "Keine bekannte Rap-Grösse gefunden." },
   gl: { tracks: [{ artist: "Radical (Trick77)", note: "Herkunft: Glarus.", videoUrl: "https://www.youtube.com/watch?v=6TbpilAt92Y", videoTitle: "Ringkampf (live in Glarus, 2010)" }] },
